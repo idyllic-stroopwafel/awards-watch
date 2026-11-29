@@ -7,37 +7,6 @@ X-WR-CALNAME:The Awards Watch - Oscars and Emmys
 X-WR-CALDESC:Curated Canadian Oscar and Emmy viewing calendar
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:2026-11-25-blade-runner-2099-tv-series-premiere@awards-watch
-DTSTAMP:20261122T133300Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Blade Runner 2099 — TV series premiere · Prime Video
-DESCRIPTION:Canadian status: confirmed listing. Source: https://www.
- aboutamazon.ca/news/entertainment/whats-new-on-prime-video-in-novem
- ber-including-the-lord-of-the-rings-the-rings-of-power-season-3-bla
- de-runner-2009-the-greatest-terrell-t-o-madden-golden-rivals-canada
- -vs-usa-and-more
-URL:https://www.aboutamazon.ca/news/entertainment/whats-new-on-prime
- -video-in-november-including-the-lord-of-the-rings-the-rings-of-pow
- er-season-3-blade-runner-2009-the-greatest-terrell-t-o-madden-golde
- n-rivals-canada-vs-usa-and-more
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-josephine-theatrical@awards-watch
-DTSTAMP:20261122T133300Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Josephine — Theatrical
-DESCRIPTION:Canadian status: reported / verify Canada. Source: https
- ://letterboxd.com/torontoplex/list/toronto-release-calendar/detail/
-URL:https://letterboxd.com/torontoplex/list/toronto-release-calendar
- /detail/
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-pride-and-prejudice-tv-series-premiere@awards-watch
 DTSTAMP:20261122T133300Z
 DTSTART;VALUE=DATE:20261203
