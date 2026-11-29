@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-22",
-  "notice": "November 22 supplemental digital-storefront audit: The Odyssey confirmed for digital purchase on Prime Video Canada; Peter reports a Canadian digital rental (retailer not specified). Other PVOD leads remain stale pending direct verification. Personal viewing records unchanged.",
+  "updated": "2026-11-29",
+  "notice": "November 29: Canadian subscription checks confirm Blade Runner 2099 season 1 and The Diplomat season 4. Older digital rental and theatrical leads remain unverified; no new film offer confirmed.",
   "titles": [
     {
       "title": "The Odyssey",
@@ -53,7 +53,7 @@
           "access": "rental",
           "checked": "2026-11-22",
           "source": "https://www.odysseymovie.ca/",
-          "note": "Peter reports successfully purchasing a digital rental in Canada on Nov 22; storefront unspecified. Official Canadian distributor site lists watch-at-home options. Do not treat source as independent confirmation of rental price or retailer.",
+          "note": "Peter reports successfully purchasing a digital rental in Canada on Nov 22; storefront unspecified. Official Canadian distributor site lists watch-at-home options. Do not treat source as independent confirmation of rental price or retailer. User subsequently recalled Google TV as likely retailer; not independently confirmed.",
           "season": null,
           "evidenceTier": "user-report",
           "verificationStatus": "user-confirmed"
@@ -577,6 +577,17 @@
           "evidenceTier": "A",
           "verificationStatus": "verified",
           "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
+        },
+        {
+          "region": "CA",
+          "service": "Netflix",
+          "access": "subscription",
+          "season": 4,
+          "source": "https://www.justwatch.com/ca/tv-show/the-diplomat/season-4",
+          "checked": "2026-11-29",
+          "evidenceTier": "B",
+          "verificationStatus": "verified",
+          "note": "Canadian aggregator provider check dated November 28–29, 2026."
         }
       ]
     },
@@ -1013,7 +1024,20 @@
       "synopsis": "A new mystery involving replicants in a futuristic Los Angeles.",
       "people": "Silka Luisa; Michelle Yeoh, Hunter Schafer",
       "buzzSources": [],
-      "artworkStatus": "promotional artwork"
+      "artworkStatus": "promotional artwork",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "subscription",
+          "season": 1,
+          "source": "https://www.justwatch.com/ca/tv-show/blade-runner-2099",
+          "checked": "2026-11-29",
+          "evidenceTier": "B",
+          "verificationStatus": "verified",
+          "note": "Canadian aggregator provider check dated November 28–29, 2026."
+        }
+      ]
     },
     {
       "title": "The Greatest",
@@ -1391,29 +1415,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-11-25",
-      "title": "Blade Runner 2099",
-      "kind": "TV series premiere",
-      "platform": "Prime Video",
-      "source": "https://www.aboutamazon.ca/news/entertainment/whats-new-on-prime-video-in-november-including-the-lord-of-the-rings-the-rings-of-power-season-3-blade-runner-2009-the-greatest-terrell-t-o-madden-golden-rivals-canada-vs-usa-and-more",
-      "certainty": "confirmed",
-      "region": "CA",
-      "checked": "2026-11-08",
-      "editorialTrack": "emmys-continuous",
-      "editorialPriority": "television"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Josephine",
-      "kind": "Theatrical",
-      "source": "https://letterboxd.com/torontoplex/list/toronto-release-calendar/detail/",
-      "region": "CA",
-      "certainty": "reported",
-      "checked": "2026-11-03",
-      "editorialTrack": "oscars-current",
-      "editorialPriority": "current-oscars"
-    },
     {
       "date": "2026-12-03",
       "title": "Pride and Prejudice",
