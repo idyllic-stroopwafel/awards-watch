@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "notes": "Supplemental Nov 22 check: Odyssey Prime Video Canada digital purchase independently verified; rental user-confirmed, storefront unknown. Historical aggregator PVOD leads for Project Hail Mary and The Invite require fresh direct verification. Stale does not mean unavailable.",
   "movieQueue": [
     {
@@ -556,6 +556,30 @@
       "status": "not-verified",
       "priority": "normal",
       "nextAction": "Research Canada subscription, paid rental and theatrical; identify season where TV"
+    },
+    {
+      "title": "Blade Runner 2099",
+      "type": "tv",
+      "season": 1,
+      "service": "Prime Video",
+      "access": "subscription",
+      "lastChecked": "2026-11-29",
+      "lastSource": "https://www.justwatch.com/ca/tv-show/blade-runner-2099",
+      "status": "verified",
+      "priority": "high",
+      "nextAction": "Recheck within seven days"
+    },
+    {
+      "title": "The Diplomat",
+      "type": "tv",
+      "season": 4,
+      "service": "Netflix",
+      "access": "subscription",
+      "lastChecked": "2026-11-29",
+      "lastSource": "https://www.justwatch.com/ca/tv-show/the-diplomat/season-4",
+      "status": "verified",
+      "priority": "high",
+      "nextAction": "Recheck within seven days"
     }
   ]
 }
