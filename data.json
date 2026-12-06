@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "notice": "November 29: Canadian subscription checks confirm Blade Runner 2099 season 1 and The Diplomat season 4. Older digital rental and theatrical leads remain unverified; no new film offer confirmed.",
+  "updated": "2026-12-06",
+  "notice": "December 6 recovery: Oscar forecast refreshed; Netflix Diplomat S4 and Prime Video Blade Runner 2099 S1 rechecked. Older offers marked stale. Dune Dec 18 confirmed; The Debut conflicting Dec 18/25 listings, tentative Dec 25. Full TV forecast and PVOD audit outstanding.",
   "titles": [
     {
       "title": "The Odyssey",
@@ -13,7 +13,7 @@
       "assessment": {
         "case": "Nolan’s blockbuster stature and technical ambition support a major Best Picture bid.",
         "caution": "The screenplay and emotional connection still need to match the spectacle.",
-        "verdict": "November editorial rank #1; prediction, not a nomination."
+        "verdict": "December editorial rank #1; prediction, not a nomination."
       },
       "rank": 1,
       "synopsis": "Odysseus fights his way home after the Trojan War.",
@@ -26,6 +26,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "promotional artwork",
@@ -45,7 +53,7 @@
           "note": "Canadian Prime Video storefront shows Buy UHD CAD $24.99; does not establish rental or Prime subscription.",
           "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "verified"
+          "verificationStatus": "stale"
         },
         {
           "region": "CA",
@@ -56,7 +64,7 @@
           "note": "Peter reports successfully purchasing a digital rental in Canada on Nov 22; storefront unspecified. Official Canadian distributor site lists watch-at-home options. Do not treat source as independent confirmation of rental price or retailer. User subsequently recalled Google TV as likely retailer; not independently confirmed.",
           "season": null,
           "evidenceTier": "user-report",
-          "verificationStatus": "user-confirmed"
+          "verificationStatus": "stale"
         }
       ]
     },
@@ -71,7 +79,7 @@
       "assessment": {
         "case": "Distinctive material and Netflix backing give it international awards potential.",
         "caution": "The US campaign and Academy crossover remain uncertain.",
-        "verdict": "November editorial rank #2; prediction, not a nomination."
+        "verdict": "December editorial rank #2; prediction, not a nomination."
       },
       "rank": 2,
       "synopsis": "A Spanish literary drama exploring artistic lives and queer identity.",
@@ -84,6 +92,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "promotional artwork"
@@ -91,7 +107,7 @@
     {
       "title": "Wild Horse Nine",
       "type": "movie",
-      "tier": "Frontrunner",
+      "tier": "Strong contender",
       "status": "Not recorded",
       "reaction": "",
       "poster": "https://www.movieposters.com/cdn/shop/files/wild-horse-nine_fudqmzww_71c46d00-2453-468e-b571-3aff07d0c207.jpg?v=1776095331&width=1680",
@@ -99,9 +115,9 @@
       "assessment": {
         "case": "McDonagh’s writing and acting pedigree plus festival attention make it a strong prospect.",
         "caution": "Some critical reaction questions the stylized dialogue.",
-        "verdict": "November editorial rank #3; prediction, not a nomination."
+        "verdict": "December editorial rank #4; prediction, not a nomination."
       },
-      "rank": 3,
+      "rank": 4,
       "synopsis": "Two CIA officers travel to Chile around the 1973 coup.",
       "people": "Martin McDonagh; John Malkovich, Sam Rockwell",
       "buzzSources": [
@@ -112,6 +128,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "promotional artwork"
@@ -127,10 +151,10 @@
       "assessment": {
         "case": "Audience appeal, Gosling, and ambitious crafts offer a blockbuster route.",
         "caution": "Craft nominations may prove easier than a Best Picture win.",
-        "verdict": "November editorial rank #4; prediction, not a nomination."
+        "verdict": "December editorial rank #6; prediction, not a nomination."
       },
       "mood": "either",
-      "rank": 4,
+      "rank": 6,
       "synopsis": "A science teacher sent into space must save humanity with help from an unlikely ally.",
       "people": "Phil Lord and Christopher Miller; Ryan Gosling, Sandra Hüller",
       "buzzSources": [
@@ -141,6 +165,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "promotional artwork",
@@ -162,9 +194,9 @@
       "assessment": {
         "case": "Eisenberg’s recent writing success and the acting ensemble attract attention.",
         "caution": "Its overall Best Picture momentum is less secure than individual performances.",
-        "verdict": "November editorial rank #5; prediction, not a nomination."
+        "verdict": "December editorial rank #9; prediction, not a nomination."
       },
-      "rank": 5,
+      "rank": 9,
       "synopsis": "A film-industry drama about a demanding director and artistic ambition.",
       "people": "Jesse Eisenberg; Julianne Moore, Paul Giamatti",
       "buzzSources": [
@@ -175,6 +207,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "promotional artwork"
@@ -190,9 +230,9 @@
       "assessment": {
         "case": "An established craft-awards franchise with directorial ambition.",
         "caution": "Sequels must demonstrate renewed dramatic urgency.",
-        "verdict": "November editorial rank #6; prediction, not a nomination."
+        "verdict": "December editorial rank #7; prediction, not a nomination."
       },
-      "rank": 6,
+      "rank": 7,
       "synopsis": "Paul Atreides confronts the consequences of his imperial ascent.",
       "people": "Denis Villeneuve; Timothée Chalamet, Zendaya",
       "buzzSources": [
@@ -203,6 +243,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "promotional artwork"
@@ -218,9 +266,9 @@
       "assessment": {
         "case": "A compact ensemble and tonal shifts invite acting and writing consideration.",
         "caution": "Comedy faces an uphill Best Picture campaign.",
-        "verdict": "November editorial rank #7; prediction, not a nomination."
+        "verdict": "December editorial rank #5; prediction, not a nomination."
       },
-      "rank": 7,
+      "rank": 5,
       "synopsis": "A tense dinner party forces two couples to confront their relationships.",
       "people": "Olivia Wilde; Seth Rogen, Penélope Cruz, Edward Norton",
       "buzzSources": [
@@ -231,6 +279,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "promotional artwork",
@@ -248,13 +304,13 @@
       "status": "Not recorded",
       "reaction": "",
       "tier": "Emerging",
-      "rank": 8,
+      "rank": 10,
       "synopsis": "A care-facility director navigates empathy, mortality, and dignity.",
       "people": "Ryusuke Hamaguchi; Virginie Efira, Tao Okamoto",
       "assessment": {
         "case": "Festival response and performances offer a critics-led route.",
         "caution": "Its contemplative pace may limit crossover.",
-        "verdict": "November editorial rank #8; prediction, not a nomination."
+        "verdict": "December editorial rank #10; prediction, not a nomination."
       },
       "buzzSources": [
         {
@@ -264,6 +320,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "Artwork not yet verified",
@@ -280,9 +344,9 @@
       "assessment": {
         "case": "A respected international auteur brings critics and screenplay potential.",
         "caution": "Distribution and broad awards traction are uncertain.",
-        "verdict": "November editorial rank #9; prediction, not a nomination."
+        "verdict": "December editorial rank #12; prediction, not a nomination."
       },
-      "rank": 9,
+      "rank": 12,
       "synopsis": "An intimate Korean drama about relationships and emotional ambiguity.",
       "people": "Lee Chang-dong",
       "buzzSources": [
@@ -293,6 +357,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "promotional artwork",
@@ -306,7 +378,7 @@
           "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown.",
           "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "verified"
+          "verificationStatus": "stale"
         }
       ]
     },
@@ -315,14 +387,14 @@
       "type": "movie",
       "status": "Not recorded",
       "reaction": "",
-      "tier": "Emerging",
-      "rank": 10,
+      "tier": "Frontrunner",
+      "rank": 3,
       "synopsis": "A hybrid documentary on Elizabeth Holmes before imprisonment.",
       "people": "Nathan Fielder and Lance Oppenheim; Amanda Seyfried, Christopher Abbott",
       "assessment": {
         "case": "Unusual form and festival attention support documentary and directing interest.",
         "caution": "Best Picture recognition for documentaries remains rare.",
-        "verdict": "November editorial rank #10; prediction, not a nomination."
+        "verdict": "December editorial rank #3; prediction, not a nomination."
       },
       "buzzSources": [
         {
@@ -332,6 +404,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "Artwork not yet verified",
@@ -343,13 +423,13 @@
       "status": "Not recorded",
       "reaction": "",
       "tier": "Emerging",
-      "rank": 11,
+      "rank": 13,
       "synopsis": "A dramatization of the power struggle at OpenAI.",
       "people": "Luca Guadagnino; Andrew Garfield, Yura Borisov, Mark Rylance",
       "assessment": {
         "case": "A topical subject and high-profile team suggest screenplay and acting potential.",
         "caution": "A polarizing subject and reception could complicate campaigning.",
-        "verdict": "November editorial rank #11; prediction, not a nomination."
+        "verdict": "December editorial rank #13; prediction, not a nomination."
       },
       "buzzSources": [
         {
@@ -359,6 +439,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "Artwork not yet verified",
@@ -369,14 +457,14 @@
       "type": "movie",
       "status": "Not recorded",
       "reaction": "",
-      "tier": "Emerging",
-      "rank": 12,
+      "tier": "Strong contender",
+      "rank": 8,
       "synopsis": "Ian Charleson prepares his final Hamlet performances while gravely ill.",
       "people": "Simon Stone; Andrew Scott, Olivia Colman, Billie Piper",
       "assessment": {
         "case": "Theatre-world prestige and a strong ensemble suggest acting potential.",
         "caution": "Critical reception and release strategy remain unsettled.",
-        "verdict": "November editorial rank #12; prediction, not a nomination."
+        "verdict": "December editorial rank #8; prediction, not a nomination."
       },
       "buzzSources": [
         {
@@ -386,6 +474,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "Artwork not yet verified",
@@ -402,9 +498,9 @@
       "assessment": {
         "case": "International-director pedigree gives it a festival and critics pathway.",
         "caution": "Its US campaign remains uncertain.",
-        "verdict": "November editorial rank #13; prediction, not a nomination."
+        "verdict": "December editorial rank #15; prediction, not a nomination."
       },
-      "rank": 13,
+      "rank": 15,
       "synopsis": "An intimate Romanian drama exploring family and cultural tensions.",
       "people": "Cristian Mungiu",
       "buzzSources": [
@@ -415,6 +511,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "promotional artwork"
@@ -425,13 +529,13 @@
       "status": "Not recorded",
       "reaction": "",
       "tier": "Emerging",
-      "rank": 14,
+      "rank": 11,
       "synopsis": "An unknown Stallone fights to play the lead in his own Rocky screenplay.",
       "people": "Peter Farrelly; Anthony Ippolito, Matt Dillon",
       "assessment": {
         "case": "An industry origin story could appeal to acting and writing voters.",
         "caution": "It must rise above conventional biopic formulas.",
-        "verdict": "November editorial rank #14; prediction, not a nomination."
+        "verdict": "December editorial rank #11; prediction, not a nomination."
       },
       "buzzSources": [
         {
@@ -441,6 +545,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "Artwork not yet verified",
@@ -452,13 +564,13 @@
       "status": "Not recorded",
       "reaction": "",
       "tier": "Emerging",
-      "rank": 15,
+      "rank": 14,
       "synopsis": "A New York nightlife promoter discovers he has a young son.",
       "people": "Jordan Firstman; Cara Delevingne, Diego Calva",
       "assessment": {
         "case": "A distinctive indie voice could attract critics.",
         "caution": "Awards traction remains speculative.",
-        "verdict": "November editorial rank #15; prediction, not a nomination."
+        "verdict": "December editorial rank #14; prediction, not a nomination."
       },
       "buzzSources": [
         {
@@ -468,6 +580,14 @@
         {
           "title": "Los Angeles Times BuzzMeter, October 22, 2026",
           "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-10-26/2027-oscar-predictions-best-picture"
+        },
+        {
+          "title": "AwardsWatch November 24 panel predictions",
+          "url": "https://awardswatch.com/2027-oscar-predictions-best-picture-and-best-director-november/"
+        },
+        {
+          "title": "December 3 forecast",
+          "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
       "artworkStatus": "Artwork not yet verified",
@@ -495,7 +615,7 @@
           "checked": "2026-11-08",
           "source": "https://www.justwatch.com/ca/tv-show/the-pitt",
           "note": "Canadian listing; provider's underlying check predates this review.",
-          "verificationStatus": "needs-direct-confirmation",
+          "verificationStatus": "stale",
           "evidenceTier": "B"
         },
         {
@@ -505,7 +625,7 @@
           "checked": "2026-11-08",
           "source": "https://www.justwatch.com/ca/tv-show/the-pitt",
           "note": "Paid digital purchase; not included in a subscription.",
-          "verificationStatus": "needs-direct-confirmation",
+          "verificationStatus": "stale",
           "evidenceTier": "B"
         },
         {
@@ -516,7 +636,7 @@
           "source": "https://www.crave.ca/en/series/the-pitt-57372",
           "season": 1,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
+          "verificationStatus": "stale",
           "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
         },
         {
@@ -527,7 +647,7 @@
           "source": "https://www.crave.ca/en/series/the-pitt-57372",
           "season": 2,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
+          "verificationStatus": "stale",
           "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
         }
       ],
@@ -575,7 +695,7 @@
           "source": "https://www.netflix.com/ca/title/81288983",
           "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
+          "verificationStatus": "stale",
           "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
         },
         {
@@ -584,10 +704,10 @@
           "access": "subscription",
           "season": 4,
           "source": "https://www.justwatch.com/ca/tv-show/the-diplomat/season-4",
-          "checked": "2026-11-29",
+          "checked": "2026-12-06",
           "evidenceTier": "B",
           "verificationStatus": "verified",
-          "note": "Canadian aggregator provider check dated November 28–29, 2026."
+          "note": "Canadian aggregator provider check dated 2026-12-06"
         }
       ]
     },
@@ -652,7 +772,7 @@
           "checked": "2026-11-08",
           "source": "https://www.netflix.com/ca/title/81682935",
           "note": "Canadian Netflix catalogue lists the series; season-two rollout reported November 5.",
-          "verificationStatus": "needs-direct-confirmation",
+          "verificationStatus": "stale",
           "evidenceTier": "B"
         }
       ],
@@ -705,7 +825,7 @@
           "checked": "2026-11-08",
           "source": "https://www.justwatch.com/ca/tv-show/pluribus",
           "note": "Also offered through Apple TV Amazon Channel subscription.",
-          "verificationStatus": "needs-direct-confirmation",
+          "verificationStatus": "stale",
           "evidenceTier": "B"
         },
         {
@@ -717,7 +837,7 @@
           "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown.",
           "season": 1,
           "evidenceTier": "A",
-          "verificationStatus": "verified"
+          "verificationStatus": "stale"
         }
       ],
       "synopsis": "A novelist resists a global transformation that makes people unnaturally happy.",
@@ -771,7 +891,7 @@
           "source": "https://tv.apple.com/ca/show/the-studio/umc.cmc.7518algxc4lsoobtsx30dqb52",
           "season": 1,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
+          "verificationStatus": "stale",
           "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
         }
       ]
@@ -839,7 +959,7 @@
           "source": "https://www.netflix.com/ca/title/81591296",
           "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
+          "verificationStatus": "stale",
           "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
         }
       ]
@@ -1032,10 +1152,10 @@
           "access": "subscription",
           "season": 1,
           "source": "https://www.justwatch.com/ca/tv-show/blade-runner-2099",
-          "checked": "2026-11-29",
+          "checked": "2026-12-04",
           "evidenceTier": "B",
           "verificationStatus": "verified",
-          "note": "Canadian aggregator provider check dated November 28–29, 2026."
+          "note": "Canadian aggregator provider check dated 2026-12-04"
         }
       ]
     },
@@ -1063,7 +1183,7 @@
           "checked": "2026-11-08",
           "source": "https://www.aboutamazon.ca/news/entertainment/whats-new-on-prime-video-in-november-including-the-lord-of-the-rings-the-rings-of-power-season-3-blade-runner-2009-the-greatest-terrell-t-o-madden-golden-rivals-canada-vs-usa-and-more",
           "note": "Canadian Prime Video original premiered November 4.",
-          "verificationStatus": "needs-direct-confirmation",
+          "verificationStatus": "stale",
           "evidenceTier": "B"
         }
       ]
@@ -1416,29 +1536,6 @@
   ],
   "events": [
     {
-      "date": "2026-12-03",
-      "title": "Pride and Prejudice",
-      "kind": "TV series premiere",
-      "platform": "Netflix",
-      "source": "https://editorial.rottentomatoes.com/article/tv-premiere-dates-2026",
-      "certainty": "reported",
-      "region": "North America / Canada to verify",
-      "checked": "2026-11-03",
-      "editorialTrack": "emmys-continuous",
-      "editorialPriority": "television"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Behemoth!",
-      "kind": "Theatrical",
-      "source": "https://www.thepopverse.com/upcoming-movies-new-in-theaters-this-month-coming-soon",
-      "region": "CA",
-      "checked": "2026-11-03",
-      "editorialTrack": "oscars-current",
-      "editorialPriority": "current-oscars",
-      "certainty": "reported"
-    },
-    {
       "date": "2026-12-08",
       "title": "Only Murders in the Building",
       "kind": "TV season 6 premiere",
@@ -1455,24 +1552,25 @@
       "title": "Dune: Part Three",
       "kind": "Theatrical release",
       "platform": "Canadian cinemas",
-      "source": "https://filmgrail.com/releases/canada/",
+      "source": "https://www.cineplex.com/movie/dune-part-three",
       "certainty": "confirmed",
       "region": "CA",
-      "checked": "2026-11-03",
+      "checked": "2026-12-06",
       "editorialTrack": "oscars-current",
       "editorialPriority": "current-oscars"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "title": "The Debut",
       "kind": "Canadian theatrical release",
       "platform": "Canadian cinemas",
-      "source": "https://filmgrail.com/releases/canada/",
-      "certainty": "confirmed",
+      "source": "https://www.cineplex.com/movie/the-debut",
+      "certainty": "reported",
       "region": "CA",
-      "checked": "2026-11-03",
+      "checked": "2026-12-06",
       "editorialTrack": "oscars-current",
-      "editorialPriority": "current-oscars"
+      "editorialPriority": "current-oscars",
+      "note": "Conflicting Cineplex listings Dec 18 and Dec 25; newer listing Dec 25; reconfirm."
     }
   ],
   "availabilityUpdated": "2026-11-08",
