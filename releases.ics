@@ -7,33 +7,6 @@ X-WR-CALNAME:The Awards Watch - Oscars and Emmys
 X-WR-CALDESC:Curated Canadian Oscar and Emmy viewing calendar
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:2026-12-03-pride-and-prejudice-tv-series-premiere@awards-watch
-DTSTAMP:20261122T133300Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Pride and Prejudice — TV series premiere · Netflix
-DESCRIPTION:Canadian status: reported / verify Canada. Source: https
- ://editorial.rottentomatoes.com/article/tv-premiere-dates-2026
-URL:https://editorial.rottentomatoes.com/article/tv-premiere-dates-2
- 026
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-behemoth--theatrical@awards-watch
-DTSTAMP:20261122T133300Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Behemoth! — Theatrical
-DESCRIPTION:Canadian status: reported / verify Canada. Source: https
- ://www.thepopverse.com/upcoming-movies-new-in-theaters-this-month-c
- oming-soon
-URL:https://www.thepopverse.com/upcoming-movies-new-in-theaters-this
- -month-coming-soon
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-08-only-murders-in-the-building-tv-season-6-premiere@awa
 DTSTAMP:20261122T133300Z
 DTSTART;VALUE=DATE:20261208
@@ -49,26 +22,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-dune-part-three-theatrical-release@awards-watch
-DTSTAMP:20261122T133300Z
+DTSTAMP:20261206T221500Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three — Theatrical release · Canadian cinemas
-DESCRIPTION:Canadian status: confirmed listing. Source: https://film
- grail.com/releases/canada/
-URL:https://filmgrail.com/releases/canada/
+DESCRIPTION:Canadian Cineplex advance listing.
+URL:https://www.cineplex.com/movie/dune-part-three
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-the-debut-canadian-theatrical-release@awards-watch
-DTSTAMP:20261122T133300Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTAMP:20261206T221500Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
 SUMMARY:The Debut — Canadian theatrical release · Canadian cinemas
-DESCRIPTION:Canadian status: confirmed listing. Source: https://film
- grail.com/releases/canada/
-URL:https://filmgrail.com/releases/canada/
-STATUS:CONFIRMED
+DESCRIPTION:Conflicting Canadian dates; newer Cineplex listing Dec 25.
+URL:https://www.cineplex.com/movie/the-debut
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
