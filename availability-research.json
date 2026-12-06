@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "notes": "Supplemental Nov 22 check: Odyssey Prime Video Canada digital purchase independently verified; rental user-confirmed, storefront unknown. Historical aggregator PVOD leads for Project Hail Mary and The Invite require fresh direct verification. Stale does not mean unavailable.",
   "movieQueue": [
     {
@@ -107,7 +107,7 @@
       "access": "subscription",
       "lastChecked": "2026-11-22",
       "lastSource": "https://www.netflix.com/ca/title/82106490",
-      "status": "verified",
+      "status": "stale",
       "priority": "normal",
       "nextAction": "Recheck after seven days; verify additional modes independently"
     },
@@ -311,7 +311,7 @@
       "access": "purchase",
       "lastChecked": "2026-11-22",
       "lastSource": "https://www.primevideo.com/detail/0GJKEO73O691T3BW9K4EG4R584?tr=ca",
-      "status": "verified",
+      "status": "stale",
       "priority": "high",
       "nextAction": "Recheck in seven days; separately check rental and subscription."
     }
@@ -325,7 +325,7 @@
       "access": "subscription",
       "lastChecked": "2026-11-22",
       "lastSource": "https://www.netflix.com/ca/title/81288983",
-      "status": "verified",
+      "status": "stale",
       "priority": "normal",
       "nextAction": "Recheck after seven days; verify additional modes independently"
     },
@@ -361,7 +361,7 @@
       "access": "subscription",
       "lastChecked": "2026-11-22",
       "lastSource": "https://tv.apple.com/ca/show/the-studio/umc.cmc.7518algxc4lsoobtsx30dqb52",
-      "status": "verified",
+      "status": "stale",
       "priority": "normal",
       "nextAction": "Recheck after seven days; verify additional modes independently"
     },
@@ -397,7 +397,7 @@
       "access": "subscription",
       "lastChecked": "2026-11-22",
       "lastSource": "https://www.netflix.com/ca/title/81591296",
-      "status": "verified",
+      "status": "stale",
       "priority": "normal",
       "nextAction": "Recheck after seven days; verify additional modes independently"
     },
@@ -563,7 +563,7 @@
       "season": 1,
       "service": "Prime Video",
       "access": "subscription",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-04",
       "lastSource": "https://www.justwatch.com/ca/tv-show/blade-runner-2099",
       "status": "verified",
       "priority": "high",
@@ -575,7 +575,7 @@
       "season": 4,
       "service": "Netflix",
       "access": "subscription",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "lastSource": "https://www.justwatch.com/ca/tv-show/the-diplomat/season-4",
       "status": "verified",
       "priority": "high",
