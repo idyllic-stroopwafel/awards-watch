@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-06",
-  "notes": "Supplemental Nov 22 check: Odyssey Prime Video Canada digital purchase independently verified; rental user-confirmed, storefront unknown. Historical aggregator PVOD leads for Project Hail Mary and The Invite require fresh direct verification. Stale does not mean unavailable.",
+  "updated": "2026-12-13",
+  "notes": "Supplemental Nov 22 check: Odyssey Prime Video Canada digital purchase independently verified; rental user-confirmed, storefront unknown. Historical aggregator PVOD leads for Project Hail Mary and The Invite require fresh direct verification. Stale does not mean unavailable. December 13: Verified four titles across Canadian subscription, paid digital, and theatrical listings. Other formats and stores remain unverified unless documented separately.",
   "movieQueue": [
     {
       "title": "The Odyssey",
@@ -19,25 +19,25 @@
       "title": "La Bola Negra",
       "type": "movie",
       "season": null,
-      "service": null,
-      "access": null,
-      "lastChecked": null,
-      "lastSource": null,
-      "status": "not-verified",
+      "service": "Netflix",
+      "access": "subscription",
+      "lastChecked": "2026-12-13",
+      "lastSource": "https://www.netflix.com/ca/title/82964412",
+      "status": "verified",
       "priority": "critical",
-      "nextAction": "Research Canada subscription, paid rental and theatrical; identify season where TV"
+      "nextAction": "Recheck Netflix within seven days; verify theatrical and paid offers separately."
     },
     {
       "title": "Wild Horse Nine",
       "type": "movie",
       "season": null,
-      "service": null,
-      "access": null,
-      "lastChecked": null,
-      "lastSource": "https://www.justwatch.com/ca/movie/wild-horse-nine",
-      "status": "not-verified",
+      "service": "Canadian theatres",
+      "access": "theatres",
+      "lastChecked": "2026-12-13",
+      "lastSource": "https://www.landmarkcinemas.com/film-info/wild-horse-nine",
+      "status": "verified",
       "priority": "critical",
-      "nextAction": "Recheck direct Canadian storefront and current rental/subscription/theatrical options. Nov 7 Canadian aggregator listed theatres; stale under seven-day rule."
+      "nextAction": "Recheck theatres within seven days; verify any digital release separately."
     },
     {
       "title": "Project Hail Mary",
@@ -122,6 +122,30 @@
       "status": "stale-or-superseded",
       "priority": "normal",
       "nextAction": "Reverify Canadian offer using live provider or fresh Canada-specific source; do not infer unavailable"
+    },
+    {
+      "title": "You Can See Everything",
+      "type": "movie",
+      "season": null,
+      "service": "Prime Video",
+      "access": "rental",
+      "lastChecked": "2026-12-13",
+      "lastSource": "https://www.primevideo.com/detail/0TBAC03LR69LS1W8MMYBMOVGEC?tr=ca",
+      "status": "verified",
+      "priority": "normal",
+      "nextAction": "Recheck Prime Video within seven days; verify other storefronts and subscription offers separately."
+    },
+    {
+      "title": "You Can See Everything",
+      "type": "movie",
+      "season": null,
+      "service": "Prime Video",
+      "access": "purchase",
+      "lastChecked": "2026-12-13",
+      "lastSource": "https://www.primevideo.com/detail/0TBAC03LR69LS1W8MMYBMOVGEC?tr=ca",
+      "status": "verified",
+      "priority": "normal",
+      "nextAction": "Recheck Prime Video within seven days; verify other storefronts and subscription offers separately."
     },
     {
       "title": "Artificial",
@@ -412,6 +436,18 @@
       "status": "stale-or-superseded",
       "priority": "normal",
       "nextAction": "Reverify Canadian offer using live provider or fresh Canada-specific source; do not infer unavailable"
+    },
+    {
+      "title": "Only Murders in the Building",
+      "type": "tv",
+      "season": 6,
+      "service": "Disney+",
+      "access": "subscription",
+      "lastChecked": "2026-12-13",
+      "lastSource": "https://www.disneyplus.com/en-ca/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
+      "status": "verified",
+      "priority": "normal",
+      "nextAction": "Recheck Season 6 within seven days; track episode rollout separately."
     },
     {
       "title": "Stick",

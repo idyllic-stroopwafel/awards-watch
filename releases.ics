@@ -7,20 +7,6 @@ X-WR-CALNAME:The Awards Watch - Oscars and Emmys
 X-WR-CALDESC:Curated Canadian Oscar and Emmy viewing calendar
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:2026-12-08-only-murders-in-the-building-tv-season-6-premiere@awa
-DTSTAMP:20261122T133300Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Only Murders in the Building — TV season 6 premiere · Canadi
- an platform to verify
-DESCRIPTION:Canadian status: reported / verify Canada. Source: https
- ://editorial.rottentomatoes.com/article/tv-premiere-dates-2026
-URL:https://editorial.rottentomatoes.com/article/tv-premiere-dates-2
- 026
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-dune-part-three-theatrical-release@awards-watch
 DTSTAMP:20261206T221500Z
 DTSTART;VALUE=DATE:20261218

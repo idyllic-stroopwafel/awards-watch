@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "notice": "December 6 recovery: Oscar forecast refreshed; Netflix Diplomat S4 and Prime Video Blade Runner 2099 S1 rechecked. Older offers marked stale. Dune Dec 18 confirmed; The Debut conflicting Dec 18/25 listings, tentative Dec 25. Full TV forecast and PVOD audit outstanding.",
+  "updated": "2026-12-13",
+  "notice": "December 13: Four titles have newly verified Canadian viewing options. The December 8 Only Murders in the Building premiere has passed; The Debut remains tentative. Rankings and viewing records are unchanged.",
   "titles": [
     {
       "title": "The Odyssey",
@@ -102,7 +102,20 @@
           "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
-      "artworkStatus": "promotional artwork"
+      "artworkStatus": "promotional artwork",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Netflix",
+          "access": "subscription",
+          "checked": "2026-12-13",
+          "source": "https://www.netflix.com/ca/title/82964412",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified",
+          "note": "Available with a Netflix subscription in Canada."
+        }
+      ]
     },
     {
       "title": "Wild Horse Nine",
@@ -138,7 +151,20 @@
           "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
-      "artworkStatus": "promotional artwork"
+      "artworkStatus": "promotional artwork",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-13",
+          "source": "https://www.landmarkcinemas.com/film-info/wild-horse-nine",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified",
+          "note": "Listed by Canadian exhibitors Cineplex and Landmark. Check local showtimes before heading out."
+        }
+      ]
     },
     {
       "title": "Project Hail Mary",
@@ -415,7 +441,31 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "rental",
+          "checked": "2026-12-13",
+          "source": "https://www.primevideo.com/detail/0TBAC03LR69LS1W8MMYBMOVGEC?tr=ca",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified",
+          "note": "Prime Video Store lists HD rental at C$19.99 and HD purchase at C$24.99."
+        },
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "purchase",
+          "checked": "2026-12-13",
+          "source": "https://www.primevideo.com/detail/0TBAC03LR69LS1W8MMYBMOVGEC?tr=ca",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified",
+          "note": "Prime Video Store lists HD purchase at C$24.99."
+        }
+      ]
     },
     {
       "title": "Artificial",
@@ -987,7 +1037,20 @@
         "rewatch": "Absolutely",
         "opinion": "Both",
         "recommendation": "Enthusiastically recommend"
-      }
+      },
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Disney+",
+          "access": "subscription",
+          "checked": "2026-12-13",
+          "source": "https://www.disneyplus.com/en-ca/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
+          "season": 6,
+          "evidenceTier": "A",
+          "verificationStatus": "verified",
+          "note": "Disney+ Canada lists Season 6 episodes. The full season is not confirmed available."
+        }
+      ]
     },
     {
       "title": "Stick",
@@ -1536,18 +1599,6 @@
   ],
   "events": [
     {
-      "date": "2026-12-08",
-      "title": "Only Murders in the Building",
-      "kind": "TV season 6 premiere",
-      "platform": "Canadian platform to verify",
-      "source": "https://editorial.rottentomatoes.com/article/tv-premiere-dates-2026",
-      "certainty": "reported",
-      "region": "North America / Canada to verify",
-      "checked": "2026-11-03",
-      "editorialTrack": "emmys-continuous",
-      "editorialPriority": "television"
-    },
-    {
       "date": "2026-12-18",
       "title": "Dune: Part Three",
       "kind": "Theatrical release",
@@ -1573,7 +1624,7 @@
       "note": "Conflicting Cineplex listings Dec 18 and Dec 25; newer listing Dec 25; reconfirm."
     }
   ],
-  "availabilityUpdated": "2026-11-08",
+  "availabilityUpdated": "2026-12-13",
   "availabilityPolicy": "Availability checked against Canadian or globally applicable distributor pages on 2026-11-08. Provider aggregators may have older underlying scan dates. Unverified entries expire seven days after their last evidence review; announced releases are not proof of current availability.",
   "editorialMethod": "Ranks are a curated synthesis, not an aggregate forecast. Source links describe broader races and may not discuss every listed work. No artwork or streaming provider is inferred without a source.",
   "editorialCycle": {
