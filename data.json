@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "notice": "December 13: Four titles have newly verified Canadian viewing options. The December 8 Only Murders in the Building premiere has passed; The Debut remains tentative. Rankings and viewing records are unchanged.",
+  "updated": "2026-12-17",
+  "notice": "December 17: Canadian streaming, rental, and cinema listings refreshed for Watch Tonight. Rankings and viewing records are unchanged.",
   "titles": [
     {
       "title": "The Odyssey",
@@ -44,6 +44,17 @@
         "recommendation": "Enthusiastically recommend"
       },
       "availability": [
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.justwatch.com/ca/movie/the-odyssey-2026",
+          "note": "Recent Canadian cinema listings; check your local exhibitor.",
+          "season": null,
+          "evidenceTier": "B",
+          "verificationStatus": "verified"
+        },
         {
           "region": "CA",
           "service": "Prime Video",
@@ -108,12 +119,23 @@
           "region": "CA",
           "service": "Netflix",
           "access": "subscription",
-          "checked": "2026-12-13",
+          "checked": "2026-12-17",
           "source": "https://www.netflix.com/ca/title/82964412",
+          "note": "Available with a Canadian Netflix subscription.",
           "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
-          "note": "Available with a Netflix subscription in Canada."
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/movie/la-bola-negra",
+          "note": "Select Canadian screenings; also available on Netflix.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -157,12 +179,12 @@
           "region": "CA",
           "service": "Canadian theatres",
           "access": "theatres",
-          "checked": "2026-12-13",
+          "checked": "2026-12-17",
           "source": "https://www.landmarkcinemas.com/film-info/wild-horse-nine",
+          "note": "Current Canadian cinema listings.",
           "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
-          "note": "Listed by Canadian exhibitors Cineplex and Landmark. Check local showtimes before heading out."
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -207,7 +229,44 @@
         "rewatch": "Probably not",
         "opinion": "Peter",
         "recommendation": "Not necessarily"
-      }
+      },
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0J0SQMKFG51K9S3UTU9SDEMT7D?tr=ca",
+          "note": "Available with a Canadian Prime Video subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "rental",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0J0SQMKFG51K9S3UTU9SDEMT7D?tr=ca",
+          "note": "Separate paid digital rental; check the Canadian storefront for current price.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/movie/project-hail-mary",
+          "note": "Select Canadian encore screenings are listed for December 17.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified",
+          "startsOn": "2026-12-17",
+          "endsOn": "2026-12-17"
+        }
+      ]
     },
     {
       "title": "The Debut",
@@ -279,7 +338,21 @@
           "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
-      "artworkStatus": "promotional artwork"
+      "artworkStatus": "promotional artwork",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/movie/dune-part-three",
+          "note": "December 17 previews at select cinemas; wide Canadian release December 18.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified",
+          "startsOn": "2026-12-17"
+        }
+      ]
     },
     {
       "title": "The Invite",
@@ -322,7 +395,42 @@
         "rewatch": "Probably",
         "opinion": "Both",
         "recommendation": "Recommend"
-      }
+      },
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Paramount+",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.intl.paramountplus.com/ca/movies/video/ALVE01M49MSGNJE7Q96ET3EX9085BV/",
+          "note": "Available with a Canadian Paramount+ subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "rental",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0OXDSE6X6NT9PJ34JDNU0WP3B2?tr=ca",
+          "note": "Separate paid digital rental; check the Canadian storefront for current price.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.justwatch.com/ca/movie/the-invite-2026",
+          "note": "Select Canadian cinema listings; confirm local dates with the exhibitor.",
+          "season": null,
+          "evidenceTier": "B",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "All of a Sudden",
@@ -357,7 +465,20 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/movie/all-of-a-sudden-multilingual-west",
+          "note": "In select Canadian cinemas.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Possible Love",
@@ -399,12 +520,12 @@
           "region": "CA",
           "service": "Netflix",
           "access": "subscription",
-          "checked": "2026-11-22",
+          "checked": "2026-12-17",
           "source": "https://www.netflix.com/ca/title/82106490",
-          "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown.",
+          "note": "Available with a Canadian Netflix subscription.",
           "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "stale"
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -447,12 +568,23 @@
           "region": "CA",
           "service": "Prime Video",
           "access": "rental",
-          "checked": "2026-12-13",
+          "checked": "2026-12-17",
           "source": "https://www.primevideo.com/detail/0TBAC03LR69LS1W8MMYBMOVGEC?tr=ca",
+          "note": "Prime Video Store lists an HD rental for C$19.99, separate from Prime.",
           "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
-          "note": "Prime Video Store lists HD rental at C$19.99 and HD purchase at C$24.99."
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/movie/you-can-see-everything",
+          "note": "Select Canadian screenings; also available for digital rental.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
         },
         {
           "region": "CA",
@@ -535,7 +667,20 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/movie/elsinore",
+          "note": "In select Canadian cinemas.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Fjord",
@@ -571,7 +716,20 @@
           "url": "https://michaelstelluridefilm.blogspot.com/2026/12/mtfb-oscar-update-picture-direction.html"
         }
       ],
-      "artworkStatus": "promotional artwork"
+      "artworkStatus": "promotional artwork",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "rental",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0OAX3NES24GDMAFTE3ZZAZY1UD?tr=ca",
+          "note": "Separate paid digital rental; check the Canadian storefront for current price.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "I Play Rocky",
@@ -606,7 +764,31 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "rental",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0KW2GZNR1KYOWUNE10V5YX45YU?tr=ca",
+          "note": "Separate paid digital rental; check the Canadian storefront for current price.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/en/movie/i-play-rocky",
+          "note": "In select Canadian cinemas.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Club Kid",
@@ -641,7 +823,20 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/movie/club-kid",
+          "note": "In select Canadian cinemas.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "The Pitt",
@@ -662,11 +857,12 @@
           "region": "CA",
           "service": "Crave",
           "access": "subscription",
-          "checked": "2026-11-08",
-          "source": "https://www.justwatch.com/ca/tv-show/the-pitt",
-          "note": "Canadian listing; provider's underlying check predates this review.",
-          "verificationStatus": "stale",
-          "evidenceTier": "B"
+          "checked": "2026-12-17",
+          "source": "https://www.crave.ca/en/series/the-pitt-57372",
+          "note": "Check Crave for the available seasons.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
         },
         {
           "region": "CA",
@@ -677,28 +873,6 @@
           "note": "Paid digital purchase; not included in a subscription.",
           "verificationStatus": "stale",
           "evidenceTier": "B"
-        },
-        {
-          "region": "CA",
-          "service": "Crave",
-          "access": "subscription",
-          "checked": "2026-11-22",
-          "source": "https://www.crave.ca/en/series/the-pitt-57372",
-          "season": 1,
-          "evidenceTier": "A",
-          "verificationStatus": "stale",
-          "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
-        },
-        {
-          "region": "CA",
-          "service": "Crave",
-          "access": "subscription",
-          "checked": "2026-11-22",
-          "source": "https://www.crave.ca/en/series/the-pitt-57372",
-          "season": 2,
-          "evidenceTier": "A",
-          "verificationStatus": "stale",
-          "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
         }
       ],
       "synopsis": "A Pittsburgh emergency department’s intense shift unfolds in real time.",
@@ -741,23 +915,12 @@
           "region": "CA",
           "service": "Netflix",
           "access": "subscription",
-          "checked": "2026-11-22",
+          "checked": "2026-12-17",
           "source": "https://www.netflix.com/ca/title/81288983",
-          "season": null,
-          "evidenceTier": "A",
-          "verificationStatus": "stale",
-          "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
-        },
-        {
-          "region": "CA",
-          "service": "Netflix",
-          "access": "subscription",
+          "note": "Netflix Canada lists Season 4.",
           "season": 4,
-          "source": "https://www.justwatch.com/ca/tv-show/the-diplomat/season-4",
-          "checked": "2026-12-06",
-          "evidenceTier": "B",
-          "verificationStatus": "verified",
-          "note": "Canadian aggregator provider check dated 2026-12-06"
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -778,7 +941,20 @@
       "artworkStatus": "promotional artwork",
       "poster": "https://images.vpro.nl/2z8gv0wkvbv6/w_2000/pfn_f720g9tly8o.webp",
       "mood": "serious",
-      "artworkCredit": "HBO promotional key art via VPRO Cinema"
+      "artworkCredit": "HBO promotional key art via VPRO Cinema",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Crave",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.crave.ca/en/shows",
+          "note": "Listed in Crave’s Canadian catalogue.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "War",
@@ -795,7 +971,20 @@
       },
       "buzzSources": [],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Crave",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.bellmedia.ca/the-lede/press/october-2026-crave-streaming-overview/",
+          "note": "The HBO legal drama is available on Crave in Canada.",
+          "season": 1,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Black Doves",
@@ -819,11 +1008,12 @@
           "region": "CA",
           "service": "Netflix",
           "access": "subscription",
-          "checked": "2026-11-08",
+          "checked": "2026-12-17",
           "source": "https://www.netflix.com/ca/title/81682935",
-          "note": "Canadian Netflix catalogue lists the series; season-two rollout reported November 5.",
-          "verificationStatus": "stale",
-          "evidenceTier": "B"
+          "note": "Netflix Canada lists Season 2.",
+          "season": 2,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
         }
       ],
       "artworkCredit": "Netflix promotional key art via Rotten Tomatoes"
@@ -851,7 +1041,20 @@
         "rewatch": "Probably",
         "opinion": "Peter",
         "recommendation": "Not necessarily"
-      }
+      },
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0NGJWN4I3V9O8AY50RRY31MQV4?tr=ca",
+          "note": "Prime Video Canada lists Season 3.",
+          "season": 3,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Pluribus",
@@ -870,24 +1073,14 @@
       "availability": [
         {
           "region": "CA",
-          "service": "Apple TV",
-          "access": "subscription",
-          "checked": "2026-11-08",
-          "source": "https://www.justwatch.com/ca/tv-show/pluribus",
-          "note": "Also offered through Apple TV Amazon Channel subscription.",
-          "verificationStatus": "stale",
-          "evidenceTier": "B"
-        },
-        {
-          "region": "CA",
           "service": "Apple TV+",
           "access": "subscription",
-          "checked": "2026-11-22",
+          "checked": "2026-12-17",
           "source": "https://tv.apple.com/ca/show/pluribus/umc.cmc.37axgovs2yozlyh3c2cmwzlza",
-          "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown.",
-          "season": 1,
+          "note": "Available with a Canadian Apple TV+ subscription.",
+          "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "stale"
+          "verificationStatus": "verified"
         }
       ],
       "synopsis": "A novelist resists a global transformation that makes people unnaturally happy.",
@@ -937,12 +1130,12 @@
           "region": "CA",
           "service": "Apple TV+",
           "access": "subscription",
-          "checked": "2026-11-22",
+          "checked": "2026-12-17",
           "source": "https://tv.apple.com/ca/show/the-studio/umc.cmc.7518algxc4lsoobtsx30dqb52",
+          "note": "Season 1 is streaming. Season 2 is not yet available.",
           "season": 1,
           "evidenceTier": "A",
-          "verificationStatus": "stale",
-          "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -963,7 +1156,20 @@
       "artworkStatus": "promotional artwork",
       "poster": "https://resizing.flixster.com/t4Cn-OLEM1zy6sUSNxChzYh_CaE%3D/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vUlRUVjk1NDk5Ny53ZWJw",
       "mood": "light",
-      "artworkCredit": "Apple TV promotional key art via Rotten Tomatoes"
+      "artworkCredit": "Apple TV promotional key art via Rotten Tomatoes",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Apple TV+",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.apple.com/ca/tv-pr/originals/ted-lasso/",
+          "note": "Apple lists Season 4 as streaming.",
+          "season": 4,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Youth",
@@ -980,7 +1186,20 @@
       },
       "buzzSources": [],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Crave",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.crave.ca/series/youth-61797",
+          "note": "The 2026 comedy series, not the film of the same name.",
+          "season": 1,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Nobody Wants This",
@@ -1005,12 +1224,12 @@
           "region": "CA",
           "service": "Netflix",
           "access": "subscription",
-          "checked": "2026-11-22",
+          "checked": "2026-12-17",
           "source": "https://www.netflix.com/ca/title/81591296",
-          "season": null,
+          "note": "Netflix Canada lists Season 3.",
+          "season": 3,
           "evidenceTier": "A",
-          "verificationStatus": "stale",
-          "note": "Direct Canadian provider page reviewed November 22; season-specific only where shown."
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -1043,12 +1262,12 @@
           "region": "CA",
           "service": "Disney+",
           "access": "subscription",
-          "checked": "2026-12-13",
+          "checked": "2026-12-17",
           "source": "https://www.disneyplus.com/en-ca/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
+          "note": "Season 6 episodes are available; check Disney+ for the latest episode.",
           "season": 6,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
-          "note": "Disney+ Canada lists Season 6 episodes. The full season is not confirmed available."
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -1069,7 +1288,20 @@
       "artworkStatus": "promotional artwork",
       "poster": "https://resizing.flixster.com/-jDeeFMPrLsGvWxTrQPPOkTQFvw%3D/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNjY1NDQ1MTMtNjQ5Mi00ZTY5LWE1YTEtOTUzMjMwMGEzODY5LnBuZw%3D%3D",
       "mood": "light",
-      "artworkCredit": "Apple TV promotional key art via Rotten Tomatoes"
+      "artworkCredit": "Apple TV promotional key art via Rotten Tomatoes",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Apple TV+",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.apple.com/ca/tv-pr/originals/stick/",
+          "note": "Season 2 episodes are available.",
+          "season": 2,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "St. Denis Medical",
@@ -1088,7 +1320,20 @@
       "artworkStatus": "promotional artwork",
       "poster": "https://www.impawards.com/tv/posters/st_denis_medical_xlg.jpg",
       "mood": "light",
-      "artworkCredit": "NBC promotional key art via IMP Awards"
+      "artworkCredit": "NBC promotional key art via IMP Awards",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Crave",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.justwatch.com/ca/tv-show/st-denis-medical",
+          "note": "Canadian listings show Crave; check the provider for individual episodes.",
+          "season": 3,
+          "evidenceTier": "B",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Widow's Bay",
@@ -1118,7 +1363,20 @@
         "rewatch": "Absolutely",
         "opinion": "Peter",
         "recommendation": "Enthusiastically recommend"
-      }
+      },
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Apple TV+",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://tv.apple.com/ca/show/widows-bay/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2",
+          "note": "Available with a Canadian Apple TV+ subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "East of Eden",
@@ -1136,7 +1394,20 @@
       "synopsis": "A new adaptation of Steinbeck’s intergenerational family saga.",
       "people": "Zoe Kazan; Florence Pugh",
       "buzzSources": [],
-      "artworkStatus": "promotional artwork"
+      "artworkStatus": "promotional artwork",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Netflix",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.netflix.com/ca/title/81611854",
+          "note": "Available with a Canadian Netflix subscription.",
+          "season": 1,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Carrie",
@@ -1155,7 +1426,20 @@
       "people": "Mike Flanagan",
       "buzzSources": [],
       "artworkStatus": "promotional artwork",
-      "mood": "serious"
+      "mood": "serious",
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2?tr=ca",
+          "note": "Available with a Canadian Prime Video subscription.",
+          "season": 1,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "The Altruists",
@@ -1172,7 +1456,20 @@
       },
       "buzzSources": [],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Netflix",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.netflix.com/ca/title/81681910",
+          "note": "Available with a Canadian Netflix subscription.",
+          "season": 1,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Pride and Prejudice",
@@ -1189,7 +1486,20 @@
       },
       "buzzSources": [],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Netflix",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.netflix.com/ca/title/81737965",
+          "note": "The 2026 limited series starring Emma Corrin.",
+          "season": 1,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Blade Runner 2099",
@@ -1213,12 +1523,12 @@
           "region": "CA",
           "service": "Prime Video",
           "access": "subscription",
-          "season": 1,
-          "source": "https://www.justwatch.com/ca/tv-show/blade-runner-2099",
-          "checked": "2026-12-04",
-          "evidenceTier": "B",
-          "verificationStatus": "verified",
-          "note": "Canadian aggregator provider check dated 2026-12-04"
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF?tr=ca",
+          "note": "Available with a Canadian Prime Video subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -1243,11 +1553,12 @@
           "region": "CA",
           "service": "Prime Video",
           "access": "subscription",
-          "checked": "2026-11-08",
-          "source": "https://www.aboutamazon.ca/news/entertainment/whats-new-on-prime-video-in-november-including-the-lord-of-the-rings-the-rings-of-power-season-3-blade-runner-2009-the-greatest-terrell-t-o-madden-golden-rivals-canada-vs-usa-and-more",
-          "note": "Canadian Prime Video original premiered November 4.",
-          "verificationStatus": "stale",
-          "evidenceTier": "B"
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0OBM77GPYM2VYKXSR9MWW80Z4J?tr=ca",
+          "note": "Available with a Canadian Prime Video subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -1266,7 +1577,20 @@
       },
       "buzzSources": [],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Netflix",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.netflix.com/ca/title/82087625",
+          "note": "Available with a Canadian Netflix subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Way of the Warrior Kid",
@@ -1283,7 +1607,20 @@
       },
       "buzzSources": [],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Apple TV+",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.apple.com/ca/tv-pr/originals/way-of-the-warrior-kid/",
+          "note": "Available with a Canadian Apple TV+ subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "The Man with the Bag",
@@ -1300,7 +1637,20 @@
       },
       "buzzSources": [],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0KNW7EGFPTSTAD0R3T05LT9JVU?tr=ca",
+          "note": "Available with a Canadian Prime Video subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "A Dog’s Perfect Christmas",
@@ -1317,7 +1667,20 @@
       },
       "buzzSources": [],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Netflix",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.netflix.com/ca/title/82090597",
+          "note": "Available with a Canadian Netflix subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Bad Day",
@@ -1334,7 +1697,20 @@
       },
       "buzzSources": [],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Netflix",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.netflix.com/ca/title/81481306",
+          "note": "Available with a Canadian Netflix subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Digger",
@@ -1386,7 +1762,20 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0M1G8W35R6LZYZ25OYBKKX3PBF?tr=ca",
+          "note": "Available with a Canadian Prime Video subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Sense and Sensibility",
@@ -1412,7 +1801,20 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "rental",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0RW6DU7MD7WMUSON3YCK3TBVLF?tr=ca",
+          "note": "Separate paid digital rental; check the Canadian storefront for current price.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Behemoth!",
@@ -1438,7 +1840,20 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/movie/behemoth",
+          "note": "In select Canadian cinemas.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Being Heumann",
@@ -1464,7 +1879,20 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Apple TV+",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.apple.com/ca/tv-pr/originals/being-heumann/",
+          "note": "Available with a Canadian Apple TV+ subscription.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "The Further Mis-Adventures of Cliff Booth",
@@ -1490,7 +1918,20 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.justwatch.com/ca/movie/the-adventures-of-cliff-booth",
+          "note": "Select Canadian screenings remain listed; Netflix begins December 23.",
+          "season": null,
+          "evidenceTier": "B",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Josephine",
@@ -1516,7 +1957,20 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://cms.landmarkcinemas.com/film-info/josephine",
+          "note": "In select Canadian cinemas.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Tender Loving Care",
@@ -1568,7 +2022,31 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "rental",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0J00UIU04GIH8VWQC2VWLJIUJT?tr=ca",
+          "note": "Separate paid digital rental; check the Canadian storefront for current price.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-17",
+          "source": "https://www.cineplex.com/movie/paper-tiger",
+          "note": "Select Canadian screenings; also available for digital rental.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     },
     {
       "title": "Michael",
@@ -1594,7 +2072,31 @@
         }
       ],
       "artworkStatus": "Artwork not yet verified",
-      "poster": null
+      "poster": null,
+      "availability": [
+        {
+          "region": "CA",
+          "service": "Crave",
+          "access": "subscription",
+          "checked": "2026-12-17",
+          "source": "https://www.crave.ca/movie/michael-61597",
+          "note": "On Crave; check the provider for the required plan.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "rental",
+          "checked": "2026-12-17",
+          "source": "https://www.primevideo.com/detail/0TGV4AISR3S2UGLHZJ4FV4EM9J?tr=ca",
+          "note": "Separate paid digital rental; check the Canadian storefront for current price.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        }
+      ]
     }
   ],
   "events": [
@@ -1624,8 +2126,8 @@
       "note": "Conflicting Cineplex listings Dec 18 and Dec 25; newer listing Dec 25; reconfirm."
     }
   ],
-  "availabilityUpdated": "2026-12-13",
-  "availabilityPolicy": "Availability checked against Canadian or globally applicable distributor pages on 2026-11-08. Provider aggregators may have older underlying scan dates. Unverified entries expire seven days after their last evidence review; announced releases are not proof of current availability.",
+  "availabilityUpdated": "2026-12-17",
+  "availabilityPolicy": "Watch Tonight uses verified Canadian listings, not live inventory. Listings expire seven days after verification, or sooner when a dated screening ends. Announced releases and advance ticket sales do not establish current availability.",
   "editorialMethod": "Ranks are a curated synthesis, not an aggregate forecast. Source links describe broader races and may not discuss every listed work. No artwork or streaming provider is inferred without a source.",
   "editorialCycle": {
     "rule": "Keep current Oscars in focus until the ceremony; open next year's Oscar race only after it. Track Emmys continuously with rising emphasis through eligibility, nominations and ceremony.",
