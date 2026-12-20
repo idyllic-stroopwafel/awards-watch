@@ -553,8 +553,8 @@
     {
       "title": "You Can See Everything",
       "type": "movie",
-      "status": "Not recorded",
-      "reaction": "",
+      "status": "Watched",
+      "reaction": "A really interesting exploration of storytelling and narrative building. The runtime flies by.",
       "tier": "Frontrunner",
       "rank": 3,
       "synopsis": "A hybrid documentary on Elizabeth Holmes before imprisonment.",
@@ -618,7 +618,11 @@
           "verificationStatus": "verified",
           "note": "Prime Video Store lists HD purchase at C$24.99."
         }
-      ]
+      ],
+      "personal": {
+        "verdict": "Loved it",
+        "opinion": "Both"
+      }
     },
     {
       "title": "Artificial",
@@ -1436,8 +1440,8 @@
       "title": "East of Eden",
       "type": "tv",
       "tier": "Limited series",
-      "status": "Excited to watch",
-      "reaction": "Really excited to watch.",
+      "status": "Watched",
+      "reaction": "Beautifully made, dark, and emotional. Hil already wants to watch it again.",
       "poster": "https://cdn.moviefone.com/admin-uploads/highlights/images/east-of-eden-season-1-official-poster_1778695739.webp",
       "artworkCredit": "Netflix official key art via Moviefone",
       "assessment": {
@@ -1461,7 +1465,12 @@
           "evidenceTier": "A",
           "verificationStatus": "verified"
         }
-      ]
+      ],
+      "personal": {
+        "verdict": "Loved it",
+        "opinion": "Both",
+        "rewatch": "Absolutely"
+      }
     },
     {
       "title": "Carrie",
@@ -1559,8 +1568,8 @@
       "title": "Blade Runner 2099",
       "type": "tv",
       "tier": "Limited series",
-      "status": "Excited to watch",
-      "reaction": "Really excited to watch.",
+      "status": "Watched",
+      "reaction": "It’s a vibe, but that’s definitely why it’s worth watching.",
       "poster": "https://hermes.media.static.aol.com/media/2026/07/24/6a1cd0d7-7c78-35d6-858d-5d660c19f590/ee7a3b32-1f1f-4afa-bff1-38c3a95b29c9.jpg",
       "artworkCredit": "Prime Video official first-look photography via AOL",
       "assessment": {
@@ -1595,7 +1604,11 @@
           "evidenceTier": "B",
           "verificationStatus": "verified"
         }
-      ]
+      ],
+      "personal": {
+        "verdict": "Liked it",
+        "opinion": "Peter"
+      }
     },
     {
       "title": "The Greatest",
