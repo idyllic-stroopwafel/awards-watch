@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "notice": "December 17: Canadian streaming, rental, and cinema listings refreshed for Watch Tonight. Rankings and viewing records are unchanged.",
+  "updated": "2026-12-20",
+  "notice": "December 20 partial refresh: Dune in cinemas; Odyssey digital purchase refreshed; The Debut confirmed Dec 25; Cliff Booth Netflix Dec 23 and The Pitt returns Jan 7. Other Dec 17 checks retain original dates.",
   "titles": [
     {
       "title": "The Odyssey",
@@ -46,28 +46,6 @@
       "availability": [
         {
           "region": "CA",
-          "service": "Canadian theatres",
-          "access": "theatres",
-          "checked": "2026-12-17",
-          "source": "https://www.justwatch.com/ca/movie/the-odyssey-2026",
-          "note": "Recent Canadian cinema listings; check your local exhibitor.",
-          "season": null,
-          "evidenceTier": "B",
-          "verificationStatus": "verified"
-        },
-        {
-          "region": "CA",
-          "service": "Prime Video",
-          "access": "purchase",
-          "checked": "2026-11-22",
-          "source": "https://www.primevideo.com/detail/0GJKEO73O691T3BW9K4EG4R584?tr=ca",
-          "note": "Canadian Prime Video storefront shows Buy UHD CAD $24.99; does not establish rental or Prime subscription.",
-          "season": null,
-          "evidenceTier": "A",
-          "verificationStatus": "stale"
-        },
-        {
-          "region": "CA",
           "service": "Digital storefront (user-reported)",
           "access": "rental",
           "checked": "2026-11-22",
@@ -76,6 +54,50 @@
           "season": null,
           "evidenceTier": "user-report",
           "verificationStatus": "stale"
+        },
+        {
+          "region": "CA",
+          "service": "Apple TV Store",
+          "access": "purchase",
+          "checked": "2026-12-20",
+          "source": "https://www.justwatch.com/ca/movie/the-odyssey-2026",
+          "note": "C$24.99.",
+          "season": null,
+          "evidenceTier": "B",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "purchase",
+          "checked": "2026-12-20",
+          "source": "https://www.primevideo.com/detail/0GJKEO73O691T3BW9K4EG4R584?tr=ca",
+          "note": "C$24.99.",
+          "season": null,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "CosmoGo",
+          "access": "purchase",
+          "checked": "2026-12-20",
+          "source": "https://www.justwatch.com/ca/movie/the-odyssey-2026",
+          "note": "C$27.99.",
+          "season": null,
+          "evidenceTier": "B",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Canadian theatres",
+          "access": "theatres",
+          "checked": "2026-12-20",
+          "source": "https://www.justwatch.com/ca/movie/the-odyssey-2026",
+          "note": "Current Canadian tickets listed Dec 19.",
+          "season": null,
+          "evidenceTier": "B",
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -179,11 +201,11 @@
           "region": "CA",
           "service": "Canadian theatres",
           "access": "theatres",
-          "checked": "2026-12-17",
-          "source": "https://www.landmarkcinemas.com/film-info/wild-horse-nine",
-          "note": "Current Canadian cinema listings.",
+          "checked": "2026-12-20",
+          "source": "https://www.justwatch.com/ca/movie/wild-horse-nine",
+          "note": "Canadian tickets listed Dec 19.",
           "season": null,
-          "evidenceTier": "A",
+          "evidenceTier": "B",
           "verificationStatus": "verified"
         }
       ]
@@ -262,7 +284,7 @@
           "note": "Select Canadian encore screenings are listed for December 17.",
           "season": null,
           "evidenceTier": "A",
-          "verificationStatus": "verified",
+          "verificationStatus": "stale",
           "startsOn": "2026-12-17",
           "endsOn": "2026-12-17"
         }
@@ -344,13 +366,12 @@
           "region": "CA",
           "service": "Canadian theatres",
           "access": "theatres",
-          "checked": "2026-12-17",
-          "source": "https://www.cineplex.com/movie/dune-part-three",
-          "note": "December 17 previews at select cinemas; wide Canadian release December 18.",
+          "checked": "2026-12-20",
+          "source": "https://kinocalendar.com/toronto/movies/1170608",
+          "note": "Toronto screenings through Dec 24.",
           "season": null,
-          "evidenceTier": "A",
-          "verificationStatus": "verified",
-          "startsOn": "2026-12-17"
+          "evidenceTier": "B",
+          "verificationStatus": "verified"
         }
       ]
     },
@@ -873,6 +894,28 @@
           "note": "Paid digital purchase; not included in a subscription.",
           "verificationStatus": "stale",
           "evidenceTier": "B"
+        },
+        {
+          "region": "CA",
+          "service": "Crave",
+          "access": "subscription",
+          "checked": "2026-12-20",
+          "source": "https://www.crave.ca/en/series/the-pitt-57372",
+          "note": "Two seasons listed.",
+          "season": 1,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Crave",
+          "access": "subscription",
+          "checked": "2026-12-20",
+          "source": "https://www.crave.ca/en/series/the-pitt-57372",
+          "note": "Two seasons listed.",
+          "season": 2,
+          "evidenceTier": "A",
+          "verificationStatus": "verified"
         }
       ],
       "synopsis": "A Pittsburgh emergency department’s intense shift unfolds in real time.",
@@ -952,6 +995,17 @@
           "note": "Listed in Crave’s Canadian catalogue.",
           "season": null,
           "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Crave",
+          "access": "subscription",
+          "checked": "2026-12-20",
+          "source": "https://www.justwatch.com/ca/tv-show/the-gilded-age",
+          "note": "Four seasons available.",
+          "season": 4,
+          "evidenceTier": "B",
           "verificationStatus": "verified"
         }
       ]
@@ -1262,11 +1316,11 @@
           "region": "CA",
           "service": "Disney+",
           "access": "subscription",
-          "checked": "2026-12-17",
-          "source": "https://www.disneyplus.com/en-ca/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
-          "note": "Season 6 episodes are available; check Disney+ for the latest episode.",
+          "checked": "2026-12-20",
+          "source": "https://www.justwatch.com/ca/tv-show/only-murders-in-the-building",
+          "note": "Season 6 currently releasing.",
           "season": 6,
-          "evidenceTier": "A",
+          "evidenceTier": "B",
           "verificationStatus": "verified"
         }
       ]
@@ -1528,6 +1582,17 @@
           "note": "Available with a Canadian Prime Video subscription.",
           "season": null,
           "evidenceTier": "A",
+          "verificationStatus": "verified"
+        },
+        {
+          "region": "CA",
+          "service": "Prime Video",
+          "access": "subscription",
+          "checked": "2026-12-20",
+          "source": "https://www.justwatch.com/ca/tv-show/blade-runner-2099",
+          "note": "Eight episodes listed.",
+          "season": 1,
+          "evidenceTier": "B",
           "verificationStatus": "verified"
         }
       ]
@@ -2101,16 +2166,15 @@
   ],
   "events": [
     {
-      "date": "2026-12-18",
-      "title": "Dune: Part Three",
-      "kind": "Theatrical release",
-      "platform": "Canadian cinemas",
-      "source": "https://www.cineplex.com/movie/dune-part-three",
+      "date": "2026-12-23",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "kind": "Subscription debut",
+      "platform": "Netflix",
+      "source": "https://mobilesyrup.com/2026/11/18/new-on-netflix-canada-december-2026/",
       "certainty": "confirmed",
       "region": "CA",
-      "checked": "2026-12-06",
-      "editorialTrack": "oscars-current",
-      "editorialPriority": "current-oscars"
+      "checked": "2026-12-20",
+      "editorialTrack": "oscars-current"
     },
     {
       "date": "2026-12-25",
@@ -2118,15 +2182,26 @@
       "kind": "Canadian theatrical release",
       "platform": "Canadian cinemas",
       "source": "https://www.cineplex.com/movie/the-debut",
-      "certainty": "reported",
+      "certainty": "confirmed",
       "region": "CA",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "editorialTrack": "oscars-current",
       "editorialPriority": "current-oscars",
-      "note": "Conflicting Cineplex listings Dec 18 and Dec 25; newer listing Dec 25; reconfirm."
+      "note": "Cineplex and Landmark both list December 25."
+    },
+    {
+      "date": "2027-01-07",
+      "title": "The Pitt",
+      "kind": "TV season 3 premiere",
+      "platform": "Crave",
+      "source": "https://www.crave.ca/en/series/the-pitt-57372",
+      "certainty": "confirmed",
+      "region": "CA",
+      "checked": "2026-12-20",
+      "editorialTrack": "emmys-current"
     }
   ],
-  "availabilityUpdated": "2026-12-17",
+  "availabilityUpdated": "2026-12-20",
   "availabilityPolicy": "Watch Tonight uses verified Canadian listings, not live inventory. Listings expire seven days after verification, or sooner when a dated screening ends. Announced releases and advance ticket sales do not establish current availability.",
   "editorialMethod": "Ranks are a curated synthesis, not an aggregate forecast. Source links describe broader races and may not discuss every listed work. No artwork or streaming provider is inferred without a source.",
   "editorialCycle": {
