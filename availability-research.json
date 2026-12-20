@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "notes": "Supplemental Nov 22 check: Odyssey Prime Video Canada digital purchase independently verified; rental user-confirmed, storefront unknown. Historical aggregator PVOD leads for Project Hail Mary and The Invite require fresh direct verification. Stale does not mean unavailable. December 13: Verified four titles across Canadian subscription, paid digital, and theatrical listings. Other formats and stores remain unverified unless documented separately.",
   "movieQueue": [
     {
@@ -9,11 +9,11 @@
       "season": null,
       "service": "Canadian theatres",
       "access": "theatres",
-      "lastChecked": "2026-11-22",
-      "lastSource": "https://www.odysseymovie.ca/",
-      "status": "partially-verified",
+      "lastChecked": "2026-12-20",
+      "lastSource": "https://www.justwatch.com/ca/movie/the-odyssey-2026",
+      "status": "verified",
       "priority": "high",
-      "nextAction": "Confirm specific Canadian digital rental storefront and price; check Apple TV Store, Prime Video rental, Google TV, Cineplex; Prime Video purchase verified 2026-11-22; user confirms rental on unspecified storefront."
+      "nextAction": "Recheck before expiry."
     },
     {
       "title": "La Bola Negra",
@@ -33,11 +33,11 @@
       "season": null,
       "service": "Canadian theatres",
       "access": "theatres",
-      "lastChecked": "2026-12-13",
-      "lastSource": "https://www.landmarkcinemas.com/film-info/wild-horse-nine",
+      "lastChecked": "2026-12-20",
+      "lastSource": "https://www.justwatch.com/ca/movie/wild-horse-nine",
       "status": "verified",
-      "priority": "critical",
-      "nextAction": "Recheck theatres within seven days; verify any digital release separately."
+      "priority": "high",
+      "nextAction": "Recheck before expiry."
     },
     {
       "title": "Project Hail Mary",
@@ -333,11 +333,47 @@
       "season": null,
       "service": "Prime Video",
       "access": "purchase",
-      "lastChecked": "2026-11-22",
+      "lastChecked": "2026-12-20",
       "lastSource": "https://www.primevideo.com/detail/0GJKEO73O691T3BW9K4EG4R584?tr=ca",
-      "status": "stale",
+      "status": "verified",
       "priority": "high",
-      "nextAction": "Recheck in seven days; separately check rental and subscription."
+      "nextAction": "Recheck before expiry."
+    },
+    {
+      "title": "The Odyssey",
+      "type": "movie",
+      "season": null,
+      "service": "Apple TV Store",
+      "access": "purchase",
+      "lastChecked": "2026-12-20",
+      "lastSource": "https://www.justwatch.com/ca/movie/the-odyssey-2026",
+      "status": "verified",
+      "priority": "high",
+      "nextAction": "Recheck before expiry."
+    },
+    {
+      "title": "The Odyssey",
+      "type": "movie",
+      "season": null,
+      "service": "CosmoGo",
+      "access": "purchase",
+      "lastChecked": "2026-12-20",
+      "lastSource": "https://www.justwatch.com/ca/movie/the-odyssey-2026",
+      "status": "verified",
+      "priority": "high",
+      "nextAction": "Recheck before expiry."
+    },
+    {
+      "title": "Dune: Part Three",
+      "type": "movie",
+      "season": null,
+      "service": "Canadian theatres",
+      "access": "theatres",
+      "lastChecked": "2026-12-20",
+      "lastSource": "https://kinocalendar.com/toronto/movies/1170608",
+      "status": "verified",
+      "priority": "high",
+      "nextAction": "Recheck before expiry."
     }
   ],
   "tvQueue": [
@@ -443,11 +479,11 @@
       "season": 6,
       "service": "Disney+",
       "access": "subscription",
-      "lastChecked": "2026-12-13",
-      "lastSource": "https://www.disneyplus.com/en-ca/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
+      "lastChecked": "2026-12-20",
+      "lastSource": "https://www.justwatch.com/ca/tv-show/only-murders-in-the-building",
       "status": "verified",
-      "priority": "normal",
-      "nextAction": "Recheck Season 6 within seven days; track episode rollout separately."
+      "priority": "high",
+      "nextAction": "Recheck before expiry."
     },
     {
       "title": "Stick",
@@ -599,11 +635,11 @@
       "season": 1,
       "service": "Prime Video",
       "access": "subscription",
-      "lastChecked": "2026-12-04",
+      "lastChecked": "2026-12-20",
       "lastSource": "https://www.justwatch.com/ca/tv-show/blade-runner-2099",
       "status": "verified",
       "priority": "high",
-      "nextAction": "Recheck within seven days"
+      "nextAction": "Recheck before expiry."
     },
     {
       "title": "The Diplomat",
@@ -616,6 +652,42 @@
       "status": "verified",
       "priority": "high",
       "nextAction": "Recheck within seven days"
+    },
+    {
+      "title": "The Gilded Age",
+      "type": "tv",
+      "season": 4,
+      "service": "Crave",
+      "access": "subscription",
+      "lastChecked": "2026-12-20",
+      "lastSource": "https://www.justwatch.com/ca/tv-show/the-gilded-age",
+      "status": "verified",
+      "priority": "high",
+      "nextAction": "Recheck before expiry."
+    },
+    {
+      "title": "The Pitt",
+      "type": "tv",
+      "season": 1,
+      "service": "Crave",
+      "access": "subscription",
+      "lastChecked": "2026-12-20",
+      "lastSource": "https://www.crave.ca/en/series/the-pitt-57372",
+      "status": "verified",
+      "priority": "high",
+      "nextAction": "Recheck before expiry."
+    },
+    {
+      "title": "The Pitt",
+      "type": "tv",
+      "season": 2,
+      "service": "Crave",
+      "access": "subscription",
+      "lastChecked": "2026-12-20",
+      "lastSource": "https://www.crave.ca/en/series/the-pitt-57372",
+      "status": "verified",
+      "priority": "high",
+      "nextAction": "Recheck before expiry."
     }
   ]
 }
