@@ -7,25 +7,41 @@ X-WR-CALNAME:The Awards Watch - Oscars and Emmys
 X-WR-CALDESC:Curated Canadian Oscar and Emmy viewing calendar
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:2026-12-18-dune-part-three-theatrical-release@awards-watch
-DTSTAMP:20261206T221500Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Dune: Part Three — Theatrical release · Canadian cinemas
-DESCRIPTION:Canadian Cineplex advance listing.
-URL:https://www.cineplex.com/movie/dune-part-three
+UID:cliff-booth-netflix-ca@awards-watch
+DTSTAMP:20261220T133715Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:The Further Mis-Adventures of Cliff Booth — Subscription debut 
+ · Netflix
+DESCRIPTION:Canadian release listing. Source: https://mobilesyrup.com/202
+ 6/11/18/new-on-netflix-canada-december-2026/
+URL:https://mobilesyrup.com/2026/11/18/new-on-netflix-canada-december-202
+ 6/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-the-debut-canadian-theatrical-release@awards-watch
-DTSTAMP:20261206T221500Z
+DTSTAMP:20261220T133715Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Debut — Canadian theatrical release · Canadian cinemas
-DESCRIPTION:Conflicting Canadian dates; newer Cineplex listing Dec 25.
+DESCRIPTION:Canadian release listing. Source: https://www.cineplex.com/mo
+ vie/the-debut
 URL:https://www.cineplex.com/movie/the-debut
-STATUS:TENTATIVE
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-pitt-season-3-crave@awards-watch
+DTSTAMP:20261220T133715Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:The Pitt — TV season 3 premiere · Crave
+DESCRIPTION:Canadian release listing. Source: https://www.crave.ca/en/ser
+ ies/the-pitt-57372
+URL:https://www.crave.ca/en/series/the-pitt-57372
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
