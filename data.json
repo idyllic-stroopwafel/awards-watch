@@ -330,8 +330,8 @@
       "title": "Dune: Part Three",
       "type": "movie",
       "tier": "Strong contender",
-      "status": "Not recorded",
-      "reaction": "",
+      "status": "Watched",
+      "reaction": "Extremely disappointing narratively, despite impressive production value. Too often the spectacle is punctured by confusion about character motivations and emotional stakes. All five of us felt similarly. Closer to The Battle of the Five Armies than The Godfather Part III. If you care about the story and legacy of the first two movies, don’t see Part Three.",
       "poster": "https://mma.prnasia.com/media2/3004972/ADFC_4.jpg?p=publish",
       "artworkCredit": "Warner Bros. / Legendary film key art",
       "assessment": {
@@ -373,7 +373,12 @@
           "evidenceTier": "B",
           "verificationStatus": "verified"
         }
-      ]
+      ],
+      "personal": {
+        "verdict": "Disliked it",
+        "opinion": "Both",
+        "recommendation": "Do not recommend"
+      }
     },
     {
       "title": "The Invite",
